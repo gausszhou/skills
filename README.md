@@ -8,6 +8,8 @@ npx skills@latest add gausszhou/skills
 
 Forked from [mattpocock/skills](https://github.com/mattpocock/skills). Browse online at [skills.sh](https://skills.sh/gausszhou/skills).
 
+`security-audit` is vendored verbatim from [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) (MIT, see [its LICENSE](skills/security-audit/LICENSE)).
+
 ## Skills
 
 | Skill | Language | Description |
@@ -18,6 +20,7 @@ Forked from [mattpocock/skills](https://github.com/mattpocock/skills). Browse on
 | [grill-me](skills/grill-me/SKILL.md) | Chinese | `grilling` 技能的委托封装，直接触发一次盘问会话。 |
 | [grill-with-docs](skills/grill-with-docs/SKILL.md) | Chinese | 结合 `grilling` 与 `domain-modeling`——边访谈边产出 ADR 与术语表。 |
 | [handoff](skills/handoff/SKILL.md) | Chinese | 将当前对话精简为一份交接文档，供其他代理接手继续工作。 |
+| [security-audit](skills/security-audit/SKILL.md) | English | 全流程安全审计——侦察并建模信任边界、覆盖导向的漏洞狩猎、候选验证、结构化结论与报告产出。 |
 | [takeover](skills/takeover/SKILL.md) | Chinese | 读取交接文档并接手上一代理的工作，保持交接链不断。 |
 | [use-appimage](skills/use-appimage/SKILL.md) | Chinese | AppImage 的安装、运行与集成——应用菜单入口、开机自启与故障排查。 |
 | [use-linux-app](skills/use-linux-app/SKILL.md) | Chinese | Linux 桌面应用的安装、桌面/Dock 集成与验收——安装包结构、StartupWMClass、Wayland 截图与进程陷阱。 |
