@@ -27,11 +27,12 @@ Forked from [mattpocock/skills](https://github.com/mattpocock/skills). Browse on
 | [to-tickets](skills/to-tickets/SKILL.md) | upstream | Chinese | 将计划或规格拆成带阻塞依赖的纵向任务，确认后发布到跟踪器或本地文件。 |
 | [use-appimage](skills/use-appimage/SKILL.md) | original | Chinese | AppImage 的安装、运行与集成——应用菜单入口、开机自启与故障排查。 |
 | [use-linux-app](skills/use-linux-app/SKILL.md) | original | Chinese | Linux 桌面应用的安装、桌面/Dock 集成与验收——安装包结构、StartupWMClass、Wayland 截图与进程陷阱。 |
+| [writing-for-agents](skills/writing-for-agents/SKILL.md) | upstream | Chinese | 为代理编写技能和指导文档：组织上下文、设计完成标准、精简指令。 |
 
 **Origin 含义**
 
 - `original` — 本仓库原创，fork 父仓库中不存在对应技能。
-- `upstream` — 源自 [mattpocock/skills](https://github.com/mattpocock/skills) 的中文译本；上游对应位置为 `skills/engineering/` 与 `skills/productivity/` 目录。其中 `handoff` 改了交接文档存放位置（`.tmp/handoff`）、`domain-modeling` 后来整篇重译、`grilling` 已与上游改版分叉；`to-spec` 和 `to-tickets` 改为从项目配置或用户处确定 issue 跟踪器与标签，`retro` 在 `writing-for-agents` 不可用时遵循仓库约定。
+- `upstream` — 源自 [mattpocock/skills](https://github.com/mattpocock/skills) 的中文译本；上游对应位置为 `skills/engineering/` 与 `skills/productivity/` 目录。其中 `handoff` 改了交接文档存放位置（`.tmp/handoff`）、`domain-modeling` 后来整篇重译、`grilling` 已与上游改版分叉；`to-spec` 和 `to-tickets` 改为从项目配置或用户处确定 issue 跟踪器与标签。
 - `vendored` — 第三方技能整包引入，未做修改，版权与许可见各自目录。
 - `fork` — 第三方技能的分叉，保留原版权与许可证；与基线的差异（删了什么、改了什么、怎么同步）见技能目录下的 `UPSTREAM.md`。
 
